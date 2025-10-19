@@ -1,0 +1,4 @@
+# Example MySQL database configuration
+db.url=jdbc:mysql://localhost:3306/computec_db?allowPublicKeyRetrieval=true&useSSL=false&serverTimezone=UTC
+db.user=your_mysql_user
+db.password=your_mysql_password
