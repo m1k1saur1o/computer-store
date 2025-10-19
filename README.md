@@ -70,6 +70,7 @@ If using Maven from the command line:
 
 ### 5. Project Structure
 
+```plaintext
 computer-store/
 ├── src/
 │   ├── main/
@@ -95,7 +96,7 @@ computer-store/
 │
 ├── README.md
 └── .gitignore
-
+```
 
 ###  Author
 
